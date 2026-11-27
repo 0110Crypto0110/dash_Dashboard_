@@ -1,0 +1,109 @@
+{
+  "intervalo_ms": 250,
+  "tamanho_esfera": 420,
+  "mostrar_logo": true,
+  "mostrar_nomes": true,
+  "gravacao_s": 5,
+  "retencao_dias": 30,
+  "fonte": "simulacao",
+  "serial_porta": "auto",
+  "serial_baud": 115200,
+  "sensores": [
+    {
+      "id": "temp",
+      "nome": "Temperatura",
+      "tipo": "temp",
+      "unidade": "°C",
+      "escala_min": 0.0,
+      "escala_max": 50.0,
+      "op_min": 15.0,
+      "op_max": 32.0,
+      "margem_pct": 20.0,
+      "visivel": true,
+      "canal": "temp",
+      "home_tipo": "esfera",
+      "layout": [
+        {
+          "id": "w1",
+          "tipo": "esfera",
+          "w": 4,
+          "estilo": null
+        },
+        {
+          "id": "w2",
+          "tipo": "metricas",
+          "w": 4,
+          "estilo": null
+        }
+      ],
+      "grafico": {
+        "visivel": true,
+        "estilo": "area"
+      }
+    },
+    {
+      "id": "turb",
+      "nome": "Turbidez",
+      "tipo": "turb",
+      "unidade": "NTU",
+      "escala_min": 0.0,
+      "escala_max": 100.0,
+      "op_min": 10.0,
+      "op_max": 80.0,
+      "margem_pct": 20.0,
+      "visivel": true,
+      "canal": "turb",
+      "home_tipo": "esfera",
+      "layout": [
+        {
+          "id": "w1",
+          "tipo": "esfera",
+          "w": 4,
+          "estilo": null
+        },
+        {
+          "id": "w2",
+          "tipo": "metricas",
+          "w": 4,
+          "estilo": null
+        }
+      ],
+      "grafico": {
+        "visivel": true,
+        "estilo": "area"
+      }
+    },
+    {
+      "id": "cond",
+      "nome": "Condutividade",
+      "tipo": "cond",
+      "unidade": "µS",
+      "escala_min": 0.0,
+      "escala_max": 2000.0,
+      "op_min": 150.0,
+      "op_max": 1200.0,
+      "margem_pct": 20.0,
+      "visivel": true,
+      "canal": "cond",
+      "home_tipo": "esfera",
+      "layout": [
+        {
+          "id": "w1",
+          "tipo": "esfera",
+          "w": 4,
+          "estilo": null
+        },
+        {
+          "id": "w2",
+          "tipo": "metricas",
+          "w": 4,
+          "estilo": null
+        }
+      ],
+      "grafico": {
+        "visivel": true,
+        "estilo": "area"
+      }
+    }
+  ]
+}
